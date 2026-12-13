@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.0.85 (2026-12-13)
+
+- Updated to produce stable links to DefinitelyTyped for packages published before 2026-12-13
+
 ## v2.0.84 (2026-12-06)
 
 - Updated to produce stable links to DefinitelyTyped for packages published before 2026-12-06
